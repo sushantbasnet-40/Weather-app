@@ -1,0 +1,166 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fb;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #2563a6;
+  color: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Main Pages */
+.weather-container,
+.page-container {
+  max-width: 750px;
+  margin: 45px auto;
+  padding: 25px;
+  text-align: center;
+}
+
+.weather-container > p {
+  margin-top: 10px;
+  color: #666;
+}
+
+/* City Dropdown */
+.weather-container label {
+  display: block;
+  margin-top: 30px;
+  font-weight: bold;
+}
+
+select {
+  width: 250px;
+  max-width: 100%;
+  padding: 11px;
+  margin: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: white;
+}
+
+/* Buttons */
+button {
+  background-color: #2563a6;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  margin: 6px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #174a7c;
+}
+
+/* Weather Card */
+.weather-card {
+  background: white;
+  max-width: 450px;
+  margin: 25px auto;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.weather-card h2 {
+  margin-bottom: 15px;
+}
+
+.weather-card h1 {
+  font-size: 42px;
+  color: #2563a6;
+  margin-bottom: 15px;
+}
+
+.weather-card p {
+  margin: 12px 0;
+  font-size: 16px;
+}
+
+/* Contact Form */
+.contact-form {
+  max-width: 450px;
+  margin: 25px auto;
+  text-align: left;
+}
+
+.contact-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 11px;
+  margin-top: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+}
+
+/* About Page */
+.page-container p {
+  margin: 15px 0;
+  line-height: 1.6;
+}
+
+.page-container ul {
+  display: inline-block;
+  text-align: left;
+  line-height: 2;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 18px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .weather-container,
+  .page-container {
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .weather-card {
+    padding: 22px;
+  }
+}
